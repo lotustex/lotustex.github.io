@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="42 52 276 436" role="img" aria-label="رسم توضيحي لفستان لوتس الشتوي: قطعة واحدة، كم واسع بأسورة، طول ماكسي">
+  <defs>
+    <linearGradient id="fabric" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#66734a"/>
+      <stop offset="1" stop-color="#4a5634"/>
+    </linearGradient>
+    <linearGradient id="sleeve" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a6741"/>
+      <stop offset="1" stop-color="#414c2d"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="180" cy="272" r="196" fill="#efe7d9"/>
+  <circle cx="180" cy="272" r="196" fill="none" stroke="#e3d7c3" stroke-width="1"/>
+
+  <!-- hood behind neckline -->
+  <path d="M152,112 C152,84 208,84 208,112 C208,124 152,124 152,112 Z" fill="#59663f"/>
+
+  <!-- sleeves -->
+  <path d="M156,112 L108,124 C88,176 74,244 70,286 L112,300 L140,286 L152,190 Z" fill="url(#sleeve)"/>
+  <path d="M204,112 L252,124 C272,176 286,244 290,286 L248,300 L220,286 L208,190 Z" fill="url(#sleeve)"/>
+
+  <!-- body -->
+  <path d="M150,110 C146,196 134,340 106,470 L254,470 C226,340 214,196 210,110 Z" fill="url(#fabric)"/>
+
+  <!-- neckline -->
+  <path d="M152,110 Q180,132 208,110" fill="none" stroke="#333d24" stroke-width="2.4"/>
+
+  <!-- centre seam -->
+  <path d="M180,132 L180,470" stroke="#3b4629" stroke-width="1.3" opacity=".5"/>
+
+  <!-- cuffs -->
+  <rect x="68" y="284" width="46" height="13" rx="6.5" fill="#333d24" transform="rotate(-4 91 290)"/>
+  <rect x="246" y="284" width="46" height="13" rx="6.5" fill="#333d24" transform="rotate(4 269 290)"/>
+
+  <!-- hem -->
+  <path d="M108,470 L252,470" stroke="#333d24" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+</svg>
